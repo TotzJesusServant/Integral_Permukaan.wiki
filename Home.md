@@ -1,3 +1,16 @@
+## Apakah kegunaan parameterisasi itu?
+
+Parameterisasi berguna karena memungkinkan kita untuk memetakan suatu permukaan ke dalam ruang parameter yang lebih sederhana (biasanya bidang) dan kemudian memetakan parameter-parameter ini kembali ke dalam ruang tiga dimensi untuk mendapatkan gambaran visual dari permukaan tersebut.
+## Apakah semua bangun 3 dimensi bisa diwakili oleh parameterisasi tertentu?
+
+Tidak, tidak setiap bangun ruang 3 dimensi bisa diwakili oleh parameterisasi tertentu. Beberapa bangun ruang mungkin memiliki parameterisasi yang rumit atau tidak terdefinisi dengan baik. Namun, kebanyakan bangun ruang 3 dimensi yang umum, seperti kubus, bola, silinder, kerucut, dan banyak lagi, dapat dengan mudah diwakili oleh parameterisasi.
+
+Parameterisasi berguna karena memungkinkan kita untuk memetakan suatu permukaan ke dalam ruang parameter yang lebih sederhana (biasanya bidang) dan kemudian memetakan parameter-parameter ini kembali ke dalam ruang tiga dimensi untuk mendapatkan gambaran visual dari permukaan tersebut.
+
+Namun, ada juga permukaan yang sulit atau bahkan tidak mungkin untuk diwakili oleh parameterisasi. Contohnya adalah permukaan yang sangat rumit atau memiliki lubang, seperti permukaan Moebius atau botol Klein. Dalam kasus-kasus seperti itu, kita mungkin memerlukan representasi yang lebih abstrak atau metode khusus untuk memvisualisasikannya.
+
+## Contoh soal integral permukaan
+
 Tentu, berikut adalah contoh lain soal integral permukaan:
 
 Hitung integral permukaan dari vektor lapangan \( F(x, y, z) = (y, z, x) \) di atas permukaan yang merupakan bagian atas dari kerucut \( z = \sqrt{x^2 + y^2} \) di antara \( z = 0 \) dan \( z = 2 \).
