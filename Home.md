@@ -1,0 +1,56 @@
+Tentu, berikut adalah contoh lain soal integral permukaan:
+
+Hitung integral permukaan dari vektor lapangan \( F(x, y, z) = (y, z, x) \) di atas permukaan yang merupakan bagian atas dari kerucut \( z = \sqrt{x^2 + y^2} \) di antara \( z = 0 \) dan \( z = 2 \).
+
+Kita dapat memparameterisasi permukaan kerucut sebagai berikut:
+
+\[ \mathbf{r}(u, v) = (u \cos(v), u \sin(v), u) \]
+
+di mana \( 0 \leq u \leq 2 \) dan \( 0 \leq v \leq 2\pi \).
+
+Kemudian kita hitung vektor normal terhadap permukaan:
+
+\[ d\mathbf{S} = \frac{\partial \mathbf{r}}{\partial u} \times \frac{\partial \mathbf{r}}{\partial v} \, du \, dv \]
+
+\[ = \left| \begin{matrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ \cos(v) & \sin(v) & 1 \\ -u\sin(v) & u\cos(v) & 0 \end{matrix} \right| \, du \, dv \]
+
+\[ = ((u\cos(v), u\sin(v), u) \times (-u\sin(v), u\cos(v), 0)) \, du \, dv \]
+
+\[ = \left( -u^2\cos(v)\mathbf{i} - u^2\sin(v)\mathbf{j} + u\mathbf{k} \right) \, du \, dv \]
+
+\[ = (-u^2\cos(v), -u^2\sin(v), u) \, du \, dv \]
+
+Kemudian kita hitung \( F \cdot dS \):
+
+\[ F \cdot dS = (y, z, x) \cdot (-u^2\cos(v), -u^2\sin(v), u) \, du \, dv \]
+
+\[ = -u^2y\cos(v) - u^2z\sin(v) + ux \, du \, dv \]
+
+\[ = -u^3\cos(v)\sin(v) - u^3\sin^2(v) + u^2\cos(v) \, du \, dv \]
+
+\[ = -u^3\cos(v)\sin(v) - u^3(1 - \cos^2(v)) + u^2\cos(v) \, du \, dv \]
+
+\[ = -u^3\cos(v)\sin(v) - u^3 + u^3\cos^2(v) + u^2\cos(v) \, du \, dv \]
+
+\[ = -u^3 + u^2\cos(v) \, du \, dv \]
+
+Jadi, integral permukaannya adalah:
+
+\[ \iint_S F \cdot dS = \int_0^{2\pi} \int_0^2 (-u^3 + u^2\cos(v)) \, du \, dv \]
+
+\[ = \int_0^{2\pi} \left[ -\frac{1}{4}u^4 + \frac{1}{3}u^3\cos(v) \right]_0^2 \, dv \]
+
+\[ = \int_0^{2\pi} \left( -4 + \frac{8}{3}\cos(v) \right) \, dv \]
+
+\[ = \left[ -4v + \frac{8}{3}\sin(v) \right]_0^{2\pi} \]
+
+\[ = (-8\pi) + \left( \frac{8}{3}\sin(2\pi) - \frac{8}{3}\sin(0) \right) \]
+
+\[ = -8\pi \]
+
+Jadi, integral permukaannya adalah \( -8\pi \).
+
+
+![Figure_2](https://github.com/TotzJesusServant/Integral_Permukaan/assets/117170485/88a951b0-0361-4ac2-86aa-b541e4c1e37d)
+
+
