@@ -1,3 +1,17 @@
+## Apakah integral permukaan itu?
+
+Integral permukaan adalah konsep dalam kalkulus vektor yang digunakan untuk menghitung jumlah dari suatu vektor lapangan yang melintasi atau menembus suatu permukaan dalam ruang tiga dimensi. Secara intuitif, integral permukaan dapat dianggap sebagai generalisasi dari integral garis untuk permukaan.
+
+Jika kita memiliki suatu permukaan dalam ruang tiga dimensi, kita dapat membaginya menjadi sejumlah kecil elemen permukaan atau "potongan-potongan kecil". Kemudian, kita menghitung kontribusi dari vektor lapangan melalui setiap elemen permukaan tersebut dan menjumlahkannya secara keseluruhan. Integral ini memberikan kita jumlah total dari vektor lapangan yang menyeberangi atau menembus permukaan tersebut.
+
+Secara matematis, integral permukaan dinyatakan sebagai:
+
+\[ \iint_S \mathbf{F} \cdot d\mathbf{S} \]
+
+di mana \( \mathbf{F} \) adalah vektor lapangan yang diberikan, \( S \) adalah permukaan, dan \( d\mathbf{S} \) adalah vektor elemen luas permukaan. Integral ini dihitung dengan mengambil jumlah dari hasil perkalian titik antara vektor lapangan dan vektor elemen luas permukaan di seluruh permukaan.
+
+Integral permukaan memiliki berbagai aplikasi dalam fisika, seperti dalam hukum Gauss untuk fluks medan vektor, dalam teori medan elektromagnetik, dalam fluida, dan dalam berbagai bidang ilmu lainnya.
+
 ## Apakah kegunaan parameterisasi itu?
 
 Parameterisasi berguna karena memungkinkan kita untuk memetakan suatu permukaan ke dalam ruang parameter yang lebih sederhana (biasanya bidang) dan kemudian memetakan parameter-parameter ini kembali ke dalam ruang tiga dimensi untuk mendapatkan gambaran visual dari permukaan tersebut.
