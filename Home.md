@@ -80,4 +80,7 @@ Jadi, integral permukaannya adalah \( -8\pi \).
 
 ![Figure_2](https://github.com/TotzJesusServant/Integral_Permukaan/assets/117170485/88a951b0-0361-4ac2-86aa-b541e4c1e37d)
 
+![Figure_3](https://github.com/TotzJesusServant/Integral_Permukaan/assets/117170485/b50a85a9-ff8a-408f-82f6-170166f76577)
+
+
 
