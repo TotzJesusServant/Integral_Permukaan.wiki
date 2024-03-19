@@ -82,5 +82,16 @@ Jadi, integral permukaannya adalah \( -8\pi \).
 
 ![Figure_3](https://github.com/TotzJesusServant/Integral_Permukaan/assets/117170485/b50a85a9-ff8a-408f-82f6-170166f76577)
 
+## Apakah vektor lapangan harus selalu ada dalam menghitung integral permukaan?
 
+Tidak, vektor lapangan tidak selalu harus ada dalam menghitung integral permukaan. Integral permukaan dapat dihitung untuk berbagai fungsi atau ekspresi yang berkaitan dengan permukaan, tidak hanya vektor lapangan.
 
+Beberapa contoh fungsi atau ekspresi yang dapat diintegrasikan melalui permukaan tanpa memerlukan vektor lapangan meliputi:
+
+1. **Fungsi skalar**: Misalnya, jika kita ingin mengukur fluks medan listrik melalui suatu permukaan, kita dapat menggunakan fungsi skalar yang mewakili medan listrik itu sendiri.
+
+2. **Fungsi vektor yang lain**: Selain vektor lapangan, kita juga bisa memiliki fungsi vektor lainnya yang terkait dengan fenomena fisik tertentu. Misalnya, dalam konteks aliran fluida, kita mungkin ingin mengukur fluks kecepatan aliran fluida melalui permukaan, dan untuk itu kita dapat menggunakan vektor kecepatan aliran fluida sebagai fungsi vektor.
+
+3. **Fungsi skalar atau vektor yang terkait dengan sifat fisik permukaan**: Misalnya, jika kita tertarik untuk mengukur distribusi temperatur di permukaan, kita dapat menggunakan fungsi skalar temperatur sebagai fungsi yang diintegrasikan.
+
+Jadi, meskipun vektor lapangan sering digunakan dalam konteks integral permukaan, mereka tidaklah mutlak diperlukan. Integral permukaan adalah alat yang kuat dan fleksibel yang dapat digunakan untuk mengukur berbagai sifat fisik yang terkait dengan permukaan dalam ruang tiga dimensi.
